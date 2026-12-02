@@ -1,173 +1,400 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SR87 Garage | Sarjana Racing 87</title>
-<link rel="icon" href="images/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
-<nav>
-  <div class="wrap">
-    <!-- LOGO: simpan file logo di folder images dengan nama logo.png -->
-    <a class="brand" href="#beranda">
-      <img class="logo" src="images/logo.png" alt="Logo SR87 Garage" onerror="this.outerHTML='<span class=logo-fallback>SR87</span>'">
-      SR87 Garage
-    </a>
-    <div class="menu">
-      <a href="#layanan">Layanan</a><a href="#harga">Harga</a><a href="#kalkulator">Kalkulator</a>
-      <a href="#iot">Demo IoT</a><a href="#galeri">Galeri</a><a href="#tips">Tips</a><a href="#kontak">Kontak</a>
-    </div>
-    <button class="icon-btn" id="theme" aria-label="Ganti mode gelap atau terang">Mode</button>
-    <a class="btn primary" style="padding:8px 16px" data-wa="" target="_blank" rel="noopener">WhatsApp</a>
-  </div>
-</nav>
-
-<header class="hero" id="beranda">
-  <div class="wrap">
-    <div>
-      <h1>Ready to solve your <em>engine</em> problem</h1>
-      <p>SR87 Garage (Sarjana Racing 87) melayani servis, bore up, dan setting motor, ditambah solusi IoT untuk memantau kondisi mesin lewat HP. Dipercaya 13 ribu lebih pengikut di TikTok.</p>
-      <div class="cta">
-        <a class="btn primary" data-wa="Halo SR87 Garage, saya mau konsultasi." target="_blank" rel="noopener">Konsultasi via WhatsApp</a>
-        <a class="btn ghost" href="#layanan">Lihat layanan</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SR87 Garage | Sarjana Racing 87</title>
+    <link rel="icon" href="images/logo.png" />
+    <link rel="preconnect" href="https://nts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="wrap">
+        <!-- LOGO: simpan file logo di folder images dengan nama logo.png -->
+        <a class="brand" href="#beranda">
+          <img
+            class="logo"
+            src="images/logo.png"
+            alt="Logo SR87 Garage"
+            onerror="this.outerHTML = '<span class=logo-fallback>SR87</span>'"
+          />
+          SR87 Garage
+        </a>
+        <div class="menu">
+          <a href="#layanan">Layanan</a><a href="#harga">Harga</a
+          ><a href="#kalkulator">Kalkulator</a> <a href="#iot">Demo IoT</a
+          ><a href="#galeri">Galeri</a><a href="#tips">Tips</a
+          ><a href="#kontak">Kontak</a>
+        </div>
+        <button
+          class="icon-btn"
+          id="theme"
+          aria-label="Ganti mode gelap atau terang"
+        >
+          Mode
+        </button>
+        <a
+          class="btn primary"
+          style="padding: 8px 16px"
+          data-wa=""
+          target="_blank"
+          rel="noopener"
+          >WhatsApp</a
+        >
       </div>
-      <div class="stats">
-        <div><b>13,1 rb</b><span>Pengikut TikTok</span></div>
-        <div><b>892 rb</b><span>Suka</span></div>
-        <div><b>Sen - Sab</b><span>08.00 - 16.00</span></div>
+    </nav>
+
+    <header class="hero" id="beranda">
+      <div class="wrap">
+        <div>
+          <h1>Ready to solve your <em>engine</em> problem</h1>
+          <p>
+            SR87 Garage (Sarjana Racing 87) melayani servis, bore up, dan
+            setting motor, ditambah solusi IoT untuk memantau kondisi mesin
+            lewat HP. Dipercaya 13 ribu lebih pengikut di TikTok.
+          </p>
+          <div class="cta">
+            <a
+              class="btn primary"
+              data-wa="Halo SR87 Garage, saya mau konsultasi."
+              target="_blank"
+              rel="noopener"
+              >Konsultasi via WhatsApp</a
+            >
+            <a class="btn ghost" href="#layanan">Lihat layanan</a>
+          </div>
+          <div class="stats">
+            <div><b>13,1 rb</b><span>Pengikut TikTok</span></div>
+            <div><b>892 rb</b><span>Suka</span></div>
+            <div><b>Sen - Sab</b><span>08.00 - 16.00</span></div>
+          </div>
+        </div>
+        <div class="logo-box">
+          <img
+            src="images/logo.png"
+            alt="Logo SR87 Garage"
+            onerror="
+              this.outerHTML =
+                '<div><div class=ph>SR87</div><p>Taruh logo.png di folder images</p></div>'
+            "
+          />
+        </div>
       </div>
-    </div>
-    <div class="logo-box">
-      <img src="images/logo.png" alt="Logo SR87 Garage" onerror="this.outerHTML='<div><div class=ph>SR87</div><p>Taruh logo.png di folder images</p></div>'">
-    </div>
-  </div>
-</header>
+    </header>
 
-<section id="layanan">
-  <div class="wrap">
-    <h2>Layanan kami</h2>
-    <p class="sub">Dua kategori: Mechanical untuk tenaga mesin, IoT untuk data dan keamanan motor.</p>
-    <div class="tabs" role="tablist">
-      <button class="tab" role="tab" aria-selected="true" data-tab="mech">Mechanical</button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="iot">IoT</button>
-    </div>
-    <div class="grid" id="tab-mech"></div>
-    <div class="grid" id="tab-iot" hidden></div>
-  </div>
-</section>
-
-<section id="harga" style="background:color-mix(in srgb,var(--surface) 50%,var(--bg))">
-  <div class="wrap">
-    <h2>Daftar harga estimasi</h2>
-    <p class="sub">Harga akhir tergantung kondisi motor dan permintaan.</p>
-    <div class="table-wrap"><table>
-      <thead><tr><th>Layanan</th><th>Kategori</th><th>Estimasi</th></tr></thead>
-      <tbody id="price-body"></tbody>
-    </table></div>
-    <p class="note">Catatan: angka di atas contoh. Ubah di js/config.js.</p>
-  </div>
-</section>
-
-<section id="kalkulator">
-  <div class="wrap">
-    <h2>Kalkulator estimasi biaya</h2>
-    <p class="sub">Pilih layanan yang dibutuhkan, lihat kisaran biayanya, lalu kirim ke WhatsApp.</p>
-    <div class="calc">
-      <div class="opts" id="opts"></div>
-      <div class="result">
-        <small>Estimasi total</small>
-        <div class="total" id="total">Rp 0</div>
-        <a class="btn primary" id="sendwa" href="#" target="_blank" rel="noopener">Kirim ke WhatsApp</a>
-        <p class="note">Hanya perkiraan. Harga pasti dikonfirmasi setelah motor dicek.</p>
+    <section id="layanan">
+      <div class="wrap">
+        <h2>Layanan kami</h2>
+        <p class="sub">
+          Dua kategori: Mechanical untuk tenaga mesin, IoT untuk data dan
+          keamanan motor.
+        </p>
+        <div class="tabs" role="tablist">
+          <button class="tab" role="tab" aria-selected="true" data-tab="mech">
+            Mechanical
+          </button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="iot">
+            IoT
+          </button>
+        </div>
+        <div class="grid" id="tab-mech"></div>
+        <div class="grid" id="tab-iot" hidden></div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section id="iot" style="background:color-mix(in srgb,var(--surface) 50%,var(--bg))">
-  <div class="wrap">
-    <h2>Demo dashboard IoT</h2>
-    <p class="sub">Contoh tampilan telemetri motor. Data di bawah hanya simulasi.</p>
-    <div class="dash">
-      <div class="dash-head">
-        <span>Monitoring Telemetri &middot; ECU Juken 5</span>
-        <select aria-label="Pilih motor"><option>Contoh Motor &bull; AB 1234 XY</option></select>
-        <span class="live" id="status">&#9679; Terhubung (simulasi)</span>
+    <section
+      id="harga"
+      style="background: color-mix(in srgb, var(--surface) 50%, var(--bg))"
+    >
+      <div class="wrap">
+        <h2>Daftar harga estimasi</h2>
+        <p class="sub">Harga akhir tergantung kondisi motor dan permintaan.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Layanan</th>
+                <th>Kategori</th>
+                <th>Estimasi</th>
+              </tr>
+            </thead>
+            <tbody id="price-body"></tbody>
+          </table>
+        </div>
+        <p class="note">Catatan: angka di atas contoh. Ubah di js/config.js.</p>
       </div>
-      <div class="arcs">
-        <div class="arc"><div class="arc-wrap"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="45" fill="none" stroke="#1b2636" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 60 60)"/><circle id="arc-rpm" cx="60" cy="60" r="45" fill="none" stroke="#22c7ff" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100" transform="rotate(135 60 60)"/></svg><div class="val" id="v-rpm">0</div></div><small>RPM</small></div>
-        <div class="arc"><div class="arc-wrap"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="45" fill="none" stroke="#1b2636" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 60 60)"/><circle id="arc-spd" cx="60" cy="60" r="45" fill="none" stroke="#3d8bff" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100" transform="rotate(135 60 60)"/></svg><div class="val" id="v-spd">0</div></div><small>Kecepatan km/h</small></div>
+    </section>
+
+    <section id="kalkulator">
+      <div class="wrap">
+        <h2>Kalkulator estimasi biaya</h2>
+        <p class="sub">
+          Pilih layanan yang dibutuhkan, lihat kisaran biayanya, lalu kirim ke
+          WhatsApp.
+        </p>
+        <div class="calc">
+          <div class="opts" id="opts"></div>
+          <div class="result">
+            <small>Estimasi total</small>
+            <div class="total" id="total">Rp 0</div>
+            <a
+              class="btn primary"
+              id="sendwa"
+              href="#"
+              target="_blank"
+              rel="noopener"
+              >Kirim ke WhatsApp</a
+            >
+            <p class="note">
+              Hanya perkiraan. Harga pasti dikonfirmasi setelah motor dicek.
+            </p>
+          </div>
+        </div>
       </div>
-      <div class="gauges">
-        <div class="g"><small>Throttle (%)</small><b id="v-tps">0</b><div class="bar"><i id="b-tps"></i></div></div>
-        <div class="g"><small>AFR</small><b id="v-afr">0</b><div class="bar"><i id="b-afr"></i></div></div>
-        <div class="g" id="g-temp"><small>Suhu ECT (&deg;C)</small><b id="v-temp">0</b><div class="bar"><i id="b-temp"></i></div></div>
-        <div class="g"><small>Baterai (V)</small><b id="v-bat">0</b><div class="bar"><i id="b-bat"></i></div></div>
+    </section>
+
+    <section
+      id="iot"
+      style="background: color-mix(in srgb, var(--surface) 50%, var(--bg))"
+    >
+      <div class="wrap">
+        <h2>Demo dashboard IoT</h2>
+        <p class="sub">
+          Contoh tampilan telemetri motor. Data di bawah hanya simulasi.
+        </p>
+        <div class="dash">
+          <div class="dash-head">
+            <span>Monitoring Telemetri &middot; ECU Juken 5</span>
+            <select aria-label="Pilih motor">
+              <option>Contoh Motor &bull; AB 1234 XY</option>
+            </select>
+            <span class="live" id="status">&#9679; Terhubung (simulasi)</span>
+          </div>
+          <div class="arcs">
+            <div class="arc">
+              <div class="arc-wrap">
+                <svg viewBox="0 0 120 120">
+                  <circle
+                    cx="60"
+                    cy="60"
+                    r="45"
+                    fill="none"
+                    stroke="#1b2636"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                    pathLength="100"
+                    stroke-dasharray="75 100"
+                    transform="rotate(135 60 60)"
+                  />
+                  <circle
+                    id="arc-rpm"
+                    cx="60"
+                    cy="60"
+                    r="45"
+                    fill="none"
+                    stroke="#22c7ff"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                    pathLength="100"
+                    stroke-dasharray="0 100"
+                    transform="rotate(135 60 60)"
+                  />
+                </svg>
+                <div class="val" id="v-rpm">0</div>
+              </div>
+              <small>RPM</small>
+            </div>
+            <div class="arc">
+              <div class="arc-wrap">
+                <svg viewBox="0 0 120 120">
+                  <circle
+                    cx="60"
+                    cy="60"
+                    r="45"
+                    fill="none"
+                    stroke="#1b2636"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                    pathLength="100"
+                    stroke-dasharray="75 100"
+                    transform="rotate(135 60 60)"
+                  />
+                  <circle
+                    id="arc-spd"
+                    cx="60"
+                    cy="60"
+                    r="45"
+                    fill="none"
+                    stroke="#3d8bff"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                    pathLength="100"
+                    stroke-dasharray="0 100"
+                    transform="rotate(135 60 60)"
+                  />
+                </svg>
+                <div class="val" id="v-spd">0</div>
+              </div>
+              <small>Kecepatan km/h</small>
+            </div>
+          </div>
+          <div class="gauges">
+            <div class="g">
+              <small>Throttle (%)</small><b id="v-tps">0</b>
+              <div class="bar"><i id="b-tps"></i></div>
+            </div>
+            <div class="g">
+              <small>AFR</small><b id="v-afr">0</b>
+              <div class="bar"><i id="b-afr"></i></div>
+            </div>
+            <div class="g" id="g-temp">
+              <small>Suhu ECT (&deg;C)</small><b id="v-temp">0</b>
+              <div class="bar"><i id="b-temp"></i></div>
+            </div>
+            <div class="g">
+              <small>Baterai (V)</small><b id="v-bat">0</b>
+              <div class="bar"><i id="b-bat"></i></div>
+            </div>
+          </div>
+          <div class="mini">
+            <div class="g"><small>IAT (&deg;C)</small><b id="v-iat">0</b></div>
+            <div class="g">
+              <small>Ignition Angle (&deg;)</small><b id="v-ign">0</b>
+            </div>
+            <div class="g">
+              <small>Base Map</small><b id="v-map">Stage 1</b>
+            </div>
+          </div>
+          <canvas
+            id="chart"
+            width="900"
+            height="120"
+            aria-label="Grafik RPM simulasi"
+          ></canvas>
+          <div class="rec">
+            <button id="rec">&#9679; Rekam</button
+            ><span id="recinfo">Cloud: belum ada sesi</span>
+          </div>
+        </div>
+        <div class="tech">
+          <span>ESP32</span><span>Sensor suhu</span><span>Telemetri ECU</span
+          ><span>Wi-Fi / Bluetooth</span><span>Dashboard web</span>
+        </div>
       </div>
-      <div class="mini">
-        <div class="g"><small>IAT (&deg;C)</small><b id="v-iat">0</b></div>
-        <div class="g"><small>Ignition Angle (&deg;)</small><b id="v-ign">0</b></div>
-        <div class="g"><small>Base Map</small><b id="v-map">Stage 1</b></div>
+    </section>
+
+    <section id="galeri">
+      <div class="wrap">
+        <h2>Galeri</h2>
+        <p class="sub">Hasil pengerjaan dan konten dari bengkel kami.</p>
+        <div class="gallery" id="gallery"></div>
       </div>
-      <canvas id="chart" width="900" height="120" aria-label="Grafik RPM simulasi"></canvas>
-      <div class="rec"><button id="rec">&#9679; Rekam</button><span id="recinfo">Cloud: belum ada sesi</span></div>
-    </div>
-    <div class="tech"><span>ESP32</span><span>Sensor suhu</span><span>Telemetri ECU</span><span>Wi-Fi / Bluetooth</span><span>Dashboard web</span></div>
-  </div>
-</section>
+    </section>
 
-<section id="galeri">
-  <div class="wrap">
-    <h2>Galeri</h2>
-    <p class="sub">Hasil pengerjaan dan konten dari bengkel kami.</p>
-    <div class="gallery" id="gallery"></div>
-  </div>
-</section>
-
-<section id="tips" style="background:color-mix(in srgb,var(--surface) 50%,var(--bg))">
-  <div class="wrap">
-    <h2>Tips singkat</h2>
-    <p class="sub">Biar motor tetap sehat.</p>
-    <div class="grid">
-      <div class="card"><h3>Kapan perlu tune up?</h3><p>Saat tarikan berat, boros bensin, atau knalpot berasap tidak normal. Idealnya tiap 3.000 - 5.000 km.</p></div>
-      <div class="card"><h3>Apa itu bore up?</h3><p>Memperbesar volume silinder. Tenaga naik, tapi komponen pendukung seperti kopling dan pengapian perlu menyesuaikan.</p></div>
-      <div class="card"><h3>Pentingnya setting setelah modifikasi</h3><p>Mesin yang diubah butuh campuran bahan bakar yang pas, kalau tidak bisa overheat.</p></div>
-      <div class="card"><h3>Kenapa pasang monitoring suhu?</h3><p>Suhu mesin berlebih sulit terasa. Sensor memberi peringatan dini sebelum mesin rusak.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="kontak">
-  <div class="wrap">
-    <h2>Kontak &amp; lokasi</h2>
-    <p class="sub">Konfirmasi dan pemesanan lewat WhatsApp.</p>
-    <div class="contact">
-      <ul>
-        <li><span>Alamat</span>Krajan, Grobogan, Kec. Jiwan, Kab. Madiun, Jawa Timur 63161</li>
-        <li><span>Jam buka</span>Senin - Sabtu, 08.00 - 16.00</li>
-        <li><span>WhatsApp</span><a data-wa="" target="_blank" rel="noopener">0853-1893-4393</a></li>
-        <li><span>Instagram</span><a href="https://www.instagram.com/burr_87garage" target="_blank" rel="noopener">@burr_87garage</a></li>
-        <li><span>TikTok</span><a href="https://vm.tiktok.com/ZS9P3rvrDQnBf-xoGE3/" target="_blank" rel="noopener">@sarjanaracing87garage</a></li>
-      </ul>
-      <div class="card">
-        <h3>Temukan kami</h3>
-        <p style="margin:8px 0 18px">Buka lokasi bengkel di Google Maps untuk petunjuk arah.</p>
-        <a class="btn primary" href="https://maps.app.goo.gl/fCTFC9vob4MewqeQ7" target="_blank" rel="noopener">Buka Google Maps</a>
+    <section
+      id="tips"
+      style="background: color-mix(in srgb, var(--surface) 50%, var(--bg))"
+    >
+      <div class="wrap">
+        <h2>Tips singkat</h2>
+        <p class="sub">Biar motor tetap sehat.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Kapan perlu tune up?</h3>
+            <p>
+              Saat tarikan berat, boros bensin, atau knalpot berasap tidak
+              normal. Idealnya tiap 3.000 - 5.000 km.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Apa itu bore up?</h3>
+            <p>
+              Memperbesar volume silinder. Tenaga naik, tapi komponen pendukung
+              seperti kopling dan pengapian perlu menyesuaikan.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Pentingnya setting setelah modifikasi</h3>
+            <p>
+              Mesin yang diubah butuh campuran bahan bakar yang pas, kalau tidak
+              bisa overheat.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Kenapa pasang monitoring suhu?</h3>
+            <p>
+              Suhu mesin berlebih sulit terasa. Sensor memberi peringatan dini
+              sebelum mesin rusak.
+            </p>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<footer>&copy; 2026 SR87 Garage (Sarjana Racing 87). Ready to solve your engine problem.</footer>
+    <section id="kontak">
+      <div class="wrap">
+        <h2>Kontak &amp; lokasi</h2>
+        <p class="sub">Konfirmasi dan pemesanan lewat WhatsApp.</p>
+        <div class="contact">
+          <ul>
+            <li>
+              <span>Alamat</span>Krajan, Grobogan, Kec. Jiwan, Kab. Madiun, Jawa
+              Timur 63161
+            </li>
+            <li><span>Jam buka</span>Senin - Sabtu, 08.00 - 16.00</li>
+            <li>
+              <span>WhatsApp</span
+              ><a data-wa="" target="_blank" rel="noopener">0813-3144-8469</a>
+            </li>
+            <li>
+              <span>Instagram</span
+              ><a
+                href="https://www.instagram.com/burr_87garage"
+                target="_blank"
+                rel="noopener"
+                >@burr_87garage</a
+              >
+            </li>
+            <li>
+              <span>TikTok</span
+              ><a
+                href="https://vm.tiktok.com/ZS9P3rvrDQnBf-xoGE3/"
+                target="_blank"
+                rel="noopener"
+                >@sarjanaracing87garage</a
+              >
+            </li>
+          </ul>
+          <div class="card">
+            <h3>Temukan kami</h3>
+            <p style="margin: 8px 0 18px">
+              Buka lokasi bengkel di Google Maps untuk petunjuk arah.
+            </p>
+            <a
+              class="btn primary"
+              href="https://maps.app.goo.gl/fCTFC9vob4MewqeQ7"
+              target="_blank"
+              rel="noopener"
+              >Buka Google Maps</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
 
-<script src="js/config.js"></script>
-<script src="js/ui.js"></script>
-<script src="js/calculator.js"></script>
-<script src="js/dashboard.js"></script>
-</body>
+    <footer>
+      &copy; 2026 SR87 Garage (Sarjana Racing 87). Ready to solve your engine
+      problem.
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/calculator.js"></script>
+    <script src="js/dashboard.js"></script>
+  </body>
 </html>
